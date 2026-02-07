@@ -1,5 +1,5 @@
 [project]
-name = "mcp-server-ipinfo"
+name = "iflow-mcp_briandconnelly-mcp-server-ipinfo"
 version = "0.2.0"
 description = "IP Geolocation Server for MCP"
 readme = "README.md"
@@ -33,6 +33,9 @@ Issues = "https://github.com/briandconnelly/mcp-server-ipinfo/issues"
 
 [project.scripts]
 mcp-server-ipinfo = "mcp_server_ipinfo.server:mcp.run"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/mcp_server_ipinfo"]
 
 [build-system]
 requires = ["hatchling"]

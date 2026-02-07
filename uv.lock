@@ -1,5 +1,5 @@
 version = 1
-revision = 2
+revision = 3
 requires-python = ">=3.13"
 
 [[package]]
@@ -345,6 +345,23 @@ wheels = [
 ]
 
 [[package]]
+name = "iflow-mcp-briandconnelly-mcp-server-ipinfo"
+version = "0.2.0"
+source = { editable = "." }
+dependencies = [
+    { name = "fastmcp" },
+    { name = "ipinfo" },
+    { name = "pydantic" },
+]
+
+[package.metadata]
+requires-dist = [
+    { name = "fastmcp", specifier = ">=2.9.0" },
+    { name = "ipinfo", specifier = ">=5.1.1" },
+    { name = "pydantic", specifier = ">=2.10.6" },
+]
+
+[[package]]
 name = "ipinfo"
 version = "5.1.1"
 source = { registry = "https://pypi.org/simple" }
@@ -388,23 +405,6 @@ dependencies = [
 sdist = { url = "https://files.pythonhosted.org/packages/06/f2/dc2450e566eeccf92d89a00c3e813234ad58e2ba1e31d11467a09ac4f3b9/mcp-1.9.4.tar.gz", hash = "sha256:cfb0bcd1a9535b42edaef89947b9e18a8feb49362e1cc059d6e7fc636f2cb09f", size = 333294, upload-time = "2025-06-12T08:20:30.158Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/97/fc/80e655c955137393c443842ffcc4feccab5b12fa7cb8de9ced90f90e6998/mcp-1.9.4-py3-none-any.whl", hash = "sha256:7fcf36b62936adb8e63f89346bccca1268eeca9bf6dfb562ee10b1dfbda9dac0", size = 130232, upload-time = "2025-06-12T08:20:28.551Z" },
-]
-
-[[package]]
-name = "mcp-server-ipinfo"
-version = "0.1.1"
-source = { editable = "." }
-dependencies = [
-    { name = "fastmcp" },
-    { name = "ipinfo" },
-    { name = "pydantic" },
-]
-
-[package.metadata]
-requires-dist = [
-    { name = "fastmcp", specifier = ">=2.9.0" },
-    { name = "ipinfo", specifier = ">=5.1.1" },
-    { name = "pydantic", specifier = ">=2.10.6" },
 ]
 
 [[package]]
